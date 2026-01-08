@@ -1,0 +1,61 @@
+{
+  "lesson": {
+    "id": "comm-body-language-002",
+    "title": "שפת גוף",
+    "title_en": "Body Language",
+    "category": "communication",
+    "subcategory": "non-verbal-communication",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת רכיבי התקשורת הלא-מילולית",
+        "הבנת משמעות תנוחות וג'סטות",
+        "למידה על הבדלים תרבותיים"
+      ],
+      "skills": [
+        "קריאה ופרשנות של שפת גוף",
+        "מודעות לשפת גוף עצמית",
+        "התאמת שפת גוף למצבים שונים"
+      ],
+      "values": [
+        "מודעות עצמית",
+        "רגישות תרבותית",
+        "תקשורת אותנטית"
+      ]
+    },
+    "materials_required": [
+      "מצגת עם תמונות",
+      "כרטיסיות רגשות",
+      "מראה",
+      "מצלמה/טלפון"
+    ],
+    "tags": [
+      "שפת_גוף",
+      "תקשורת_לא_מילולית",
+      "הבעות_פנים",
+      "קשר_עין",
+      "תנוחות",
+      "ג'סטות",
+      "תרבות"
+    ],
+    "related_topics": [
+      "הקשבה פעילה",
+      "תקשורת בין-תרבותית",
+      "אינטליגנציה רגשית"
+    ],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    }
+  }
+}

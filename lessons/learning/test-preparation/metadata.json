@@ -1,0 +1,57 @@
+{
+  "lesson": {
+    "id": "learning-test-preparation",
+    "title": "הכנה למבחנים",
+    "title_en": "Test Preparation",
+    "category": "learning",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת מושג ההכנה למבחנים",
+        "הבנת חשיבות הכנה למבחנים",
+        "לימוד כלים מעשיים"
+      ],
+      "skills": [
+        "פיתוח מיומנויות בהכנה למבחנים",
+        "יישום אסטרטגיות",
+        "שיפור יכולות"
+      ],
+      "values": [
+        "אחריות אישית",
+        "מודעות עצמית",
+        "כבוד והבנה"
+      ]
+    },
+    "materials_required": [
+      "מצגת PowerPoint / Google Slides",
+      "דפי עבודה",
+      "לוח/מסך הקרנה"
+    ],
+    "tags": [
+      "מבחנים",
+      "בחינות",
+      "חרדת מבחנים",
+      "הכנה למבחן",
+      "טכניקות בחינה"
+    ],
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    }
+  }
+}

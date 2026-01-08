@@ -1,0 +1,56 @@
+{
+  "lesson": {
+    "id": "values-respect",
+    "title": "כבוד",
+    "title_en": "Respect",
+    "category": "values",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת מושג הכבוד",
+        "הבנת חשיבות כבוד",
+        "לימוד כלים מעשיים"
+      ],
+      "skills": [
+        "פיתוח מיומנויות בכבוד",
+        "יישום אסטרטגיות",
+        "שיפור יכולות"
+      ],
+      "values": [
+        "אחריות אישית",
+        "מודעות עצמית",
+        "כבוד והבנה"
+      ]
+    },
+    "materials_required": [
+      "מצגת PowerPoint / Google Slides",
+      "דפי עבודה",
+      "לוח/מסך הקרנה"
+    ],
+    "tags": [
+      "כבוד",
+      "נימוס",
+      "כבוד האדם",
+      "דרך ארץ"
+    ],
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    }
+  }
+}

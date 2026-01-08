@@ -1,0 +1,54 @@
+{
+  "lesson": {
+    "id": "comm-conflict-resolution-004",
+    "title": "פתרון קונפליקטים",
+    "title_en": "Conflict Resolution",
+    "category": "communication",
+    "subcategory": "conflict-management",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת סוגי קונפליקטים",
+        "הבנת אסטרטגיות פתרון",
+        "למידת תהליך גישור"
+      ],
+      "skills": [
+        "זיהוי מקורות קונפליקט",
+        "פתרון קונפליקטים",
+        "תיווך בין צדדים"
+      ],
+      "values": [
+        "הקשבה לצד השני",
+        "סובלנות והבנה",
+        "פשרה ופתרונות Win-Win"
+      ]
+    },
+    "tags": [
+      "קונפליקטים",
+      "פתרון_בעיות",
+      "גישור",
+      "win_win",
+      "משא_ומתן",
+      "שיתוף_פעולה"
+    ],
+    "related_topics": [
+      "תקשורת לא-אלימה",
+      "הקשבה פעילה",
+      "אמפתיה"
+    ],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    }
+  }
+}

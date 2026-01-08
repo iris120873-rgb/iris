@@ -1,0 +1,56 @@
+{
+  "lesson": {
+    "id": "comm-nvc-003",
+    "title": "תקשורת לא אלימה",
+    "title_en": "Nonviolent Communication (NVC)",
+    "category": "communication",
+    "subcategory": "conflict-resolution",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת עקרונות התקשורת הלא-אלימה",
+        "הבנת 4 המרכיבים של NVC",
+        "הבחנה בין תצפית לשיפוט"
+      ],
+      "skills": [
+        "זיהוי והבעת רגשות",
+        "זיהוי צרכים מאחורי רגשות",
+        "ביצוע בקשות ברורות"
+      ],
+      "values": [
+        "אמפתיה והבנה",
+        "כבוד הדדי",
+        "תקשורת בונה"
+      ]
+    },
+    "tags": [
+      "תקשורת_לא_אלימה",
+      "NVC",
+      "רגשות",
+      "צרכים",
+      "אמפתיה",
+      "פתרון_קונפליקטים",
+      "מרשל_רוזנברג"
+    ],
+    "related_topics": [
+      "פתרון קונפליקטים",
+      "אמפתיה",
+      "אינטליגנציה רגשית",
+      "הקשבה פעילה"
+    ],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    }
+  }
+}

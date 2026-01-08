@@ -1,0 +1,31 @@
+{
+  "lesson": {
+    "id": "tech-fake-news-008",
+    "title": "פייק ניוז ואוריינות מידע",
+    "title_en": "Fake News and Media Literacy",
+    "category": "technology",
+    "subcategory": "media-literacy",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": ["הכרת פייק ניוז", "הבנת מניעים", "למידה על בועות מסננות"],
+      "skills": ["זיהוי פייק ניוז", "בדיקת מקורות", "חשיבה ביקורתית"],
+      "values": ["חשיבה ביקורתית", "אחריות לשיתוף", "צריכה מודעת"]
+    },
+    "tags": ["פייק_ניוז", "חדשות_מזויפות", "אוריינות_תקשורתית", "בדיקת_עובדות", "מקורות"],
+    "related_topics": ["אזרחות דיגיטלית", "רשתות חברתיות", "חשיבה ביקורתית"],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    }
+  }
+}

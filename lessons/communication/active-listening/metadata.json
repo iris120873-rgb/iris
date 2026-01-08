@@ -1,0 +1,114 @@
+{
+  "lesson": {
+    "id": "comm-active-listening-001",
+    "title": "הקשבה פעילה",
+    "title_en": "Active Listening",
+    "category": "communication",
+    "subcategory": "interpersonal-skills",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת המושג הקשבה פעילה ושלביה",
+        "הבנת ההבדל בין שמיעה להקשבה",
+        "למידה על רמות ההקשבה השונות"
+      ],
+      "skills": [
+        "הקשבה באופן פעיל ומודע",
+        "שאילת שאלות מבהירות",
+        "שימוש בטכניקות שיקוף ופרפרזה"
+      ],
+      "values": [
+        "כבוד והערכה לדעת הזולת",
+        "אמפתיה ורגישות",
+        "תקשורת איכותית"
+      ]
+    },
+    "materials_required": [
+      "מצגת PowerPoint / Google Slides",
+      "דפי עבודה להדפסה",
+      "כרטיסיות לתרגילי זוגות",
+      "לוח/מסך הקרנה",
+      "טיימר"
+    ],
+    "lesson_structure": [
+      {
+        "section": "פתיחה והנעה",
+        "duration_minutes": 10,
+        "activities": ["משחק השקט", "דיון קבוצתי"]
+      },
+      {
+        "section": "למידה חדשה",
+        "duration_minutes": 20,
+        "activities": ["הרצאה", "הצגת רמות הקשבה", "טכניקות הקשבה"]
+      },
+      {
+        "section": "תרגול",
+        "duration_minutes": 10,
+        "activities": ["תרגיל זוגות", "תרגול טכניקות"]
+      },
+      {
+        "section": "סיכום והטמעה",
+        "duration_minutes": 5,
+        "activities": ["סיכום", "שאלות", "משימת בית"]
+      }
+    ],
+    "assessment": {
+      "methods": ["השתתפות בדיון", "תרגיל זוגות", "שאלות סיכום", "משימת בית"],
+      "rubric_available": true
+    },
+    "homework_options": [
+      "תרגול מעשי - יומן הקשבה",
+      "תצפית וניתוח שיחה",
+      "מחקר על הקשבה במקצוע"
+    ],
+    "tags": [
+      "הקשבה_פעילה",
+      "תקשורת",
+      "מיומנויות_בין_אישיות",
+      "אמפתיה",
+      "שיחה",
+      "קשר_עין",
+      "שפת_גוף",
+      "שאלות_מבהירות"
+    ],
+    "related_topics": [
+      "תקשורת לא-אלימה",
+      "אמפתיה",
+      "שפת גוף",
+      "פתרון קונפליקטים"
+    ],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    },
+    "adaptations": {
+      "younger_students": "קצר זמני תרגילים, השתמש בדוגמאות פשוטות",
+      "advanced_students": "הוסף דיון על תקשורת בין-תרבותית ומקצועית",
+      "special_needs": "הכן כרטיסיות עם טכניקות, תרגול מובנה"
+    },
+    "cultural_sensitivity": {
+      "warnings": [
+        "היה רגיש לתלמידים מופנמים",
+        "אל תכפה שיתוף אישי מדי",
+        "וודא סביבה בטוחה"
+      ]
+    },
+    "resources": {
+      "lesson_plan": "lesson.md",
+      "assessment": "assessments/quiz.json",
+      "worksheets": "resources/documents/",
+      "presentations": "resources/",
+      "additional_reading": []
+    }
+  }
+}

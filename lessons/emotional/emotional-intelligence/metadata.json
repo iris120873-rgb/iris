@@ -1,0 +1,113 @@
+{
+  "lesson": {
+    "id": "emotional-eq-001",
+    "title": "אינטליגנציה רגשית",
+    "title_en": "Emotional Intelligence",
+    "category": "emotional",
+    "subcategory": "emotional-skills",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת מושג האינטליגנציה הרגשית",
+        "הבנת חמשת המרכיבים של EQ",
+        "הבנת חשיבות EQ בחיים"
+      ],
+      "skills": [
+        "מודעות עצמית לרגשות",
+        "ויסות רגשות באופן בריא",
+        "שיפור מיומנויות חברתיות ורגשיות"
+      ],
+      "values": [
+        "אמפתיה והבנת אחרים",
+        "הבנת חשיבות הרגשות",
+        "בגרות רגשית"
+      ]
+    },
+    "materials_required": [
+      "מצגת PowerPoint / Google Slides",
+      "דפי עבודה להדפסה",
+      "כרטיסיות עם רגשות",
+      "סרטונים (אופציונלי)",
+      "לוח/מסך הקרנה"
+    ],
+    "lesson_structure": [
+      {
+        "section": "פתיחה והנעה",
+        "duration_minutes": 10,
+        "activities": ["יומן רגשי", "דיון"]
+      },
+      {
+        "section": "למידה חדשה",
+        "duration_minutes": 20,
+        "activities": ["הרצאה", "דוגמאות", "חמשת המרכיבים"]
+      },
+      {
+        "section": "תרגול",
+        "duration_minutes": 10,
+        "activities": ["תחנות EQ", "עבודה קבוצתית"]
+      },
+      {
+        "section": "סיכום והטמעה",
+        "duration_minutes": 5,
+        "activities": ["סיכום", "רפלקציה", "משימת בית"]
+      }
+    ],
+    "assessment": {
+      "methods": ["השתתפות", "פעילות תחנות", "הבנת מרכיבים", "משימת בית"],
+      "rubric_available": true
+    },
+    "homework_options": [
+      "יומן EQ שבועי",
+      "פרויקט שיפור EQ",
+      "מחקר וסיכום"
+    ],
+    "tags": [
+      "אינטליגנציה_רגשית",
+      "EQ",
+      "רגשות",
+      "מודעות_עצמית",
+      "אמפתיה",
+      "ויסות_עצמי",
+      "מיומנויות_חברתיות"
+    ],
+    "related_topics": [
+      "אמפתיה",
+      "ניהול כעסים",
+      "הערכה עצמית",
+      "מיומנויות חברתיות"
+    ],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    },
+    "adaptations": {
+      "younger_students": "פשט והשתמש בדוגמאות קונקרטיות",
+      "advanced_students": "הוסף מחקרים ונוירולוגיה",
+      "special_needs": "כרטיסיות רגש, זמן נוסף"
+    },
+    "cultural_sensitivity": {
+      "warnings": [
+        "שים לב לתלמידים במצוקה",
+        "צור אווירה בטוחה",
+        "הפנה לעזרה מקצועית אם צריך"
+      ]
+    },
+    "resources": {
+      "lesson_plan": "lesson.md",
+      "assessment": "assessments/quiz.json",
+      "worksheets": "resources/documents/",
+      "presentations": "resources/",
+      "additional_reading": []
+    }
+  }
+}

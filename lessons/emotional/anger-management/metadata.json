@@ -1,0 +1,39 @@
+{
+  "lesson": {
+    "id": "emotional-anger-001",
+    "title": "ניהול כעסים",
+    "title_en": "Anger Management",
+    "category": "emotional",
+    "subcategory": "emotional-regulation",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": ["הכרת מקורות הכעס", "הבנת השלכות כעס לא מנוהל", "אסטרטגיות לניהול כעס"],
+      "skills": ["זיהוי כעס מוקדם", "טכניקות הרגעה", "ביטוי בריא של כעס"],
+      "values": ["הבנת תקפות הרגש", "אחריות לתגובות", "תקשורת לא-אלימה"]
+    },
+    "materials_required": ["מצגת", "דפי עבודה", "כרטיסיות", "כדור מתח", "לוח"],
+    "lesson_structure": [
+      {"section": "פתיחה", "duration_minutes": 10, "activities": ["מד כעס", "דיון"]},
+      {"section": "למידה", "duration_minutes": 20, "activities": ["הרצאה", "אסטרטגיות"]},
+      {"section": "תרגול", "duration_minutes": 10, "activities": ["נשימות", "משחק תפקידים"]},
+      {"section": "סיכום", "duration_minutes": 5, "activities": ["סיכום", "משימת בית"]}
+    ],
+    "assessment": {"methods": ["השתתפות", "תרגול", "משימת בית"], "rubric_available": true},
+    "homework_options": ["יומן כעס", "תוכנית ניהול אישית", "מחקר"],
+    "tags": ["כעס", "ניהול_רגשות", "ויסות_עצמי", "תקשורת_אסרטיבית"],
+    "related_topics": ["אינטליגנציה רגשית", "תקשורת", "ויסות עצמי"],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 25,
+    "author": {"name": "IRIS Education Platform", "date_created": "2026-01-08", "version": "1.0"},
+    "adaptations": {"younger_students": "פשט טכניקות", "advanced_students": "הוסף נוירולוגיה", "special_needs": "כלים חושיים"},
+    "cultural_sensitivity": {"warnings": ["שים לב לתלמידים בסיכון", "הפנה לייעוץ אם צריך"]},
+    "resources": {"lesson_plan": "lesson.md", "assessment": "assessments/quiz.json", "worksheets": "resources/documents/"}
+  }
+}

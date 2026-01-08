@@ -1,0 +1,54 @@
+{
+  "lesson": {
+    "id": "tech-internet-safety-005",
+    "title": "בטיחות ברשת",
+    "title_en": "Internet Safety",
+    "category": "technology",
+    "subcategory": "digital-safety",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת סיכונים באינטרנט",
+        "הבנת פרטיות דיגיטלית",
+        "למידה על סייבר בולינג והונאות"
+      ],
+      "skills": [
+        "יצירת סיסמאות חזקות",
+        "זיהוי ניסיונות הונאה",
+        "שמירה על פרטיות"
+      ],
+      "values": [
+        "אחריות דיגיטלית",
+        "מודעות לסכנות",
+        "התנהגות בטוחה"
+      ]
+    },
+    "tags": [
+      "בטיחות_ברשת",
+      "סייבר_בולינג",
+      "פרטיות",
+      "סיסמאות",
+      "הונאות",
+      "אבטחת_מידע"
+    ],
+    "related_topics": [
+      "אזרחות דיגיטלית",
+      "רשתות חברתיות",
+      "תקשורת דיגיטלית"
+    ],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    }
+  }
+}

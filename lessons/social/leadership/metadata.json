@@ -1,0 +1,115 @@
+{
+  "lesson": {
+    "id": "social-leadership-001",
+    "title": "מנהיגות",
+    "title_en": "Leadership",
+    "category": "social",
+    "subcategory": "leadership-skills",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת סגנונות מנהיגות שונים",
+        "הבנת תכונות מרכזיות של מנהיגים טובים",
+        "הבנת ההבדל בין מנהיגות לשלטון"
+      ],
+      "skills": [
+        "פיתוח כישורי מנהיגות אישיים",
+        "הנהגה בדוגמה אישית",
+        "הובלת צוותים בצורה יעילה"
+      ],
+      "values": [
+        "אחריות אישית וקבוצתית",
+        "שירות לזולת",
+        "מנהיגות מוסרית ואתית"
+      ]
+    },
+    "materials_required": [
+      "מצגת PowerPoint / Google Slides",
+      "דפי עבודה להדפסה",
+      "סרטוני דוגמה (אופציונלי)",
+      "כרטיסיות לפעילויות קבוצתיות",
+      "לוח/מסך הקרנה"
+    ],
+    "lesson_structure": [
+      {
+        "section": "פתיחה והנעה",
+        "duration_minutes": 10,
+        "activities": ["דיון קבוצתי", "תרגיל רפלקציה"]
+      },
+      {
+        "section": "למידה חדשה",
+        "duration_minutes": 20,
+        "activities": ["הצגת סגנונות מנהיגות", "דיון", "הצגת תכונות מנהיג"]
+      },
+      {
+        "section": "תרגול",
+        "duration_minutes": 10,
+        "activities": ["פעילות קבוצתית", "תרחישים מעשיים"]
+      },
+      {
+        "section": "סיכום והטמעה",
+        "duration_minutes": 5,
+        "activities": ["סיכום", "רפלקציה", "משימת בית"]
+      }
+    ],
+    "assessment": {
+      "methods": ["השתתפות בדיון", "פעילות קבוצתית", "הבנת סגנונות מנהיגות", "משימת בית"],
+      "rubric_available": true
+    },
+    "homework_options": [
+      "ניתוח מנהיג מעורר השראה",
+      "יומן מנהיגות שבועי",
+      "פרויקט מעשי - פעולת מנהיגות"
+    ],
+    "tags": [
+      "מנהיגות",
+      "סגנונות_הנהגה",
+      "עבודת_צוות",
+      "מיומנויות_חברתיות",
+      "אחריות",
+      "השראה",
+      "תקשורת",
+      "פיתוח_אישי"
+    ],
+    "related_topics": [
+      "עבודת צוות",
+      "תקשורת בין-אישית",
+      "קבלת החלטות",
+      "אינטליגנציה רגשית",
+      "אחריות חברתית"
+    ],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    },
+    "adaptations": {
+      "younger_students": "התמקד בסיפורים ובדוגמאות קונקרטיות, השתמש בסרטים ובספרים",
+      "advanced_students": "הוסף דיונים על מנהיגות ארגונית ופוליטית, אתיקה במנהיגות",
+      "special_needs": "תן תפקידי מנהיגות מותאמים, דגש כישורים ייחודיים"
+    },
+    "cultural_sensitivity": {
+      "warnings": [
+        "אל תציג מנהיגות כמשהו שמיועד רק לכוכבים",
+        "הדגש שכל אחד יכול להיות מנהיג בתחום מסוים",
+        "היה מודע למנהיגות שקטה וצנועה"
+      ]
+    },
+    "resources": {
+      "lesson_plan": "lesson.md",
+      "assessment": "assessments/quiz.json",
+      "worksheets": "resources/documents/",
+      "presentations": "resources/",
+      "additional_reading": []
+    }
+  }
+}

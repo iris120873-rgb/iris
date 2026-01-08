@@ -1,0 +1,31 @@
+{
+  "lesson": {
+    "id": "social-teamwork-009",
+    "title": "עבודת צוות",
+    "title_en": "Teamwork",
+    "category": "social",
+    "subcategory": "collaboration",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": ["עקרונות עבודת צוות", "תפקידים בצוות", "דינמיקות קבוצתיות"],
+      "skills": ["עבודה ביעילות בקבוצה", "זיהוי תפקיד מתאים", "פתרון קונפליקטים בצוות"],
+      "values": ["שיתוף פעולה", "אחריות הדדית", "סינרגיה קבוצתית"]
+    },
+    "tags": ["עבודת_צוות", "שיתוף_פעולה", "תפקידים", "דינמיקה_קבוצתית", "מנהיגות"],
+    "related_topics": ["מנהיגות", "תקשורת", "פתרון קונפליקטים"],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    }
+  }
+}

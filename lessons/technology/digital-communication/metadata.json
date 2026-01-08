@@ -1,0 +1,31 @@
+{
+  "lesson": {
+    "id": "tech-digital-communication-007",
+    "title": "תקשורת דיגיטלית",
+    "title_en": "Digital Communication",
+    "category": "technology",
+    "subcategory": "digital-literacy",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": ["כללי נטיקט", "הבדלים בין ערוצים", "אי-הבנות בכתוב"],
+      "skills": ["כתיבת הודעות ברורות", "בחירת ערוץ מתאים", "פרשנות נכונה"],
+      "values": ["כבוד דיגיטלי", "בהירות", "תקשורת אפקטיבית"]
+    },
+    "tags": ["נטיקט", "אימייל", "וואטסאפ", "תקשורת_דיגיטלית", "אתיקה_דיגיטלית"],
+    "related_topics": ["אזרחות דיגיטלית", "תקשורת", "כתיבה"],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "quiz": {
+    "title": "מבחן: אחריות חברתית",
+    "description": "מבחן להערכת הבנה בנושא אחריות חברתית",
+    "time_limit_minutes": 15,
+    "passing_score": 70,
+    "questions": [
+      {
+        "id": 1,
+        "type": "multiple_choice",
+        "question": "מהו אחריות חברתית?",
+        "options": [
+          "אופציה א'",
+          "אופציה ב'",
+          "אופציה ג'",
+          "אופציה ד'"
+        ],
+        "correct_answer": 2,
+        "explanation": "מעורבות קהילתית, עזרה לאחרים, התנדבות ויצירת שינוי"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "question": "אחריות חברתית חשוב בחיים היומיומיים",
+        "correct_answer": true,
+        "explanation": "אחריות חברתית הוא חלק חשוב מהחיים"
+      },
+      {
+        "id": 3,
+        "type": "multiple_choice",
+        "question": "איזו מהאפשרויות היא דוגמה לאחריות חברתית?",
+        "options": [
+          "דוגמה א'",
+          "דוגמה ב'",
+          "דוגמה ג'",
+          "דוגמה ד'"
+        ],
+        "correct_answer": 1,
+        "explanation": "הסבר על התשובה הנכונה"
+      },
+      {
+        "id": 4,
+        "type": "short_answer",
+        "question": "תאר במשפט אחד מדוע אחריות חברתית חשוב",
+        "sample_answers": [
+          "תשובה לדוגמה 1",
+          "תשובה לדוגמה 2"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "scenario",
+        "question": "תרחיש: איך היית מיישם אחריות חברתית במצב הבא...",
+        "sample_answers": [
+          "פתרון אפשרי 1",
+          "פתרון אפשרי 2"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_select",
+        "question": "אילו מהבאים קשורים לאחריות חברתית? (בחר כל התשובות הנכונות)",
+        "options": [
+          "אופציה 1",
+          "אופציה 2",
+          "אופציה 3",
+          "אופציה 4"
+        ],
+        "correct_answers": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "מהי דרך טובה לשפר את האחריות חברתית שלך?",
+        "options": [
+          "דרך א'",
+          "דרך ב'",
+          "דרך ג'",
+          "כל התשובות נכונות"
+        ],
+        "correct_answer": 3
+      },
+      {
+        "id": 8,
+        "type": "true_false",
+        "question": "ניתן ללמוד ולשפר אחריות חברתית",
+        "correct_answer": true,
+        "explanation": "בהחלט! אחריות חברתית הוא מיומנות שניתן לפתח"
+      },
+      {
+        "id": 9,
+        "type": "matching",
+        "question": "התאם בין המושגים הקשורים לאחריות חברתית:",
+        "pairs": [
+          {
+            "left": "מושג 1",
+            "right": "הגדרה 1"
+          },
+          {
+            "left": "מושג 2",
+            "right": "הגדרה 2"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "type": "reflection",
+        "question": "רפלקציה: מה למדת על אחריות חברתית ואיך תיישם זאת?",
+        "is_personal": true,
+        "no_wrong_answer": true
+      }
+    ],
+    "total_points": 100
+  }
+}

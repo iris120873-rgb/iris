@@ -1,0 +1,119 @@
+{
+  "quiz": {
+    "title": "מבחן: סובלנות",
+    "description": "מבחן להערכת הבנה בנושא סובלנות",
+    "time_limit_minutes": 15,
+    "passing_score": 70,
+    "questions": [
+      {
+        "id": 1,
+        "type": "multiple_choice",
+        "question": "מהו סובלנות?",
+        "options": [
+          "אופציה א'",
+          "אופציה ב'",
+          "אופציה ג'",
+          "אופציה ד'"
+        ],
+        "correct_answer": 2,
+        "explanation": "קבלת שונות, גיוון, הכלה והתגברות על דעות קדומות"
+      },
+      {
+        "id": 2,
+        "type": "true_false",
+        "question": "סובלנות חשוב בחיים היומיומיים",
+        "correct_answer": true,
+        "explanation": "סובלנות הוא חלק חשוב מהחיים"
+      },
+      {
+        "id": 3,
+        "type": "multiple_choice",
+        "question": "איזו מהאפשרויות היא דוגמה לסובלנות?",
+        "options": [
+          "דוגמה א'",
+          "דוגמה ב'",
+          "דוגמה ג'",
+          "דוגמה ד'"
+        ],
+        "correct_answer": 1,
+        "explanation": "הסבר על התשובה הנכונה"
+      },
+      {
+        "id": 4,
+        "type": "short_answer",
+        "question": "תאר במשפט אחד מדוע סובלנות חשוב",
+        "sample_answers": [
+          "תשובה לדוגמה 1",
+          "תשובה לדוגמה 2"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "scenario",
+        "question": "תרחיש: איך היית מיישם סובלנות במצב הבא...",
+        "sample_answers": [
+          "פתרון אפשרי 1",
+          "פתרון אפשרי 2"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_select",
+        "question": "אילו מהבאים קשורים לסובלנות? (בחר כל התשובות הנכונות)",
+        "options": [
+          "אופציה 1",
+          "אופציה 2",
+          "אופציה 3",
+          "אופציה 4"
+        ],
+        "correct_answers": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "מהי דרך טובה לשפר את הסובלנות שלך?",
+        "options": [
+          "דרך א'",
+          "דרך ב'",
+          "דרך ג'",
+          "כל התשובות נכונות"
+        ],
+        "correct_answer": 3
+      },
+      {
+        "id": 8,
+        "type": "true_false",
+        "question": "ניתן ללמוד ולשפר סובלנות",
+        "correct_answer": true,
+        "explanation": "בהחלט! סובלנות הוא מיומנות שניתן לפתח"
+      },
+      {
+        "id": 9,
+        "type": "matching",
+        "question": "התאם בין המושגים הקשורים לסובלנות:",
+        "pairs": [
+          {
+            "left": "מושג 1",
+            "right": "הגדרה 1"
+          },
+          {
+            "left": "מושג 2",
+            "right": "הגדרה 2"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "type": "reflection",
+        "question": "רפלקציה: מה למדת על סובלנות ואיך תיישם זאת?",
+        "is_personal": true,
+        "no_wrong_answer": true
+      }
+    ],
+    "total_points": 100
+  }
+}

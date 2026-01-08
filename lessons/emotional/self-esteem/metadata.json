@@ -1,0 +1,56 @@
+{
+  "lesson": {
+    "id": "emotional-self-esteem",
+    "title": "הערכה עצמית",
+    "title_en": "Self-Esteem",
+    "category": "emotional",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת מושג ההערכה עצמית",
+        "הבנת חשיבות הערכה עצמית",
+        "לימוד כלים מעשיים"
+      ],
+      "skills": [
+        "פיתוח מיומנויות בהערכה עצמית",
+        "יישום אסטרטגיות",
+        "שיפור יכולות"
+      ],
+      "values": [
+        "אחריות אישית",
+        "מודעות עצמית",
+        "כבוד והבנה"
+      ]
+    },
+    "materials_required": [
+      "מצגת PowerPoint / Google Slides",
+      "דפי עבודה",
+      "לוח/מסך הקרנה"
+    ],
+    "tags": [
+      "הערכה עצמית",
+      "ביטחון",
+      "קבלה עצמית",
+      "דיבור פנימי"
+    ],
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    }
+  }
+}

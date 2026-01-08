@@ -1,0 +1,54 @@
+{
+  "lesson": {
+    "id": "tech-social-networks-006",
+    "title": "רשתות חברתיות",
+    "title_en": "Social Networks",
+    "category": "technology",
+    "subcategory": "digital-wellbeing",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת השפעות רשתות חברתיות",
+        "הבנת טביעת רגל דיגיטלית",
+        "למידה על FOMO ומציאות מעוצבת"
+      ],
+      "skills": [
+        "ניהול זמן מסך בריא",
+        "חשיבה ביקורתית על תוכן",
+        "בניית נוכחות דיגיטלית חיובית"
+      ],
+      "values": [
+        "מאזן בריא אונליין-אופליין",
+        "מודעות להשפעות פסיכולוגיות",
+        "שימוש אחראי"
+      ]
+    },
+    "tags": [
+      "רשתות_חברתיות",
+      "FOMO",
+      "זמן_מסך",
+      "טביעת_רגל_דיגיטלית",
+      "מציאות_מעוצבת",
+      "בריאות_דיגיטלית"
+    ],
+    "related_topics": [
+      "בטיחות ברשת",
+      "אזרחות דיגיטלית",
+      "הערכה עצמית"
+    ],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    }
+  }
+}
