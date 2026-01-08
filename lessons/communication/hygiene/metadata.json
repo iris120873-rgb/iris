@@ -1,0 +1,115 @@
+{
+  "lesson": {
+    "id": "comm-hygiene-001",
+    "title": "הגיינה ותקשורת",
+    "title_en": "Hygiene and Communication",
+    "category": "communication",
+    "subcategory": "personal-development",
+    "language": "he",
+    "level": "intermediate",
+    "duration_minutes": 45,
+    "target_audience": {
+      "grades": ["7", "8", "9", "10", "11", "12"],
+      "age_range": "12-18",
+      "description": "תלמידי חטיבת ביניים וחטיבה עליונה"
+    },
+    "learning_objectives": {
+      "knowledge": [
+        "הכרת עקרונות ההגיינה האישית והחברתית",
+        "הבנת הקשר בין הגיינה לתקשורת בין-אישית",
+        "הבנת השפעת ההגיינה על התפיסה החברתית"
+      ],
+      "skills": [
+        "תקשורת עדינה ומכבדת על נושאי הגיינה",
+        "מודעות עצמית להיבטי הגיינה",
+        "העברת משוב בונה"
+      ],
+      "values": [
+        "אחריות אישית וחברתית",
+        "כבוד ורגישות לזולת",
+        "תקשורת בונה ומכבדת"
+      ]
+    },
+    "materials_required": [
+      "מצגת PowerPoint / Google Slides",
+      "דפי עבודה להדפסה",
+      "כרטיסיות למשחק תפקידים",
+      "לוח/מסך הקרנה"
+    ],
+    "lesson_structure": [
+      {
+        "section": "פתיחה והנעה",
+        "duration_minutes": 10,
+        "activities": ["דיון קבוצתי", "הצגת מצב"]
+      },
+      {
+        "section": "למידה חדשה",
+        "duration_minutes": 20,
+        "activities": ["הרצאה", "דיון", "הצגת טבלאות ודוגמאות"]
+      },
+      {
+        "section": "תרגול",
+        "duration_minutes": 10,
+        "activities": ["משחק תפקידים", "עבודה בזוגות"]
+      },
+      {
+        "section": "סיכום והטמעה",
+        "duration_minutes": 5,
+        "activities": ["סיכום", "שאלות", "משימת בית"]
+      }
+    ],
+    "assessment": {
+      "methods": ["השתתפות בדיון", "משחק תפקידים", "שאלות סיכום", "משימת בית"],
+      "rubric_available": true
+    },
+    "homework_options": [
+      "יומן רפלקציה",
+      "מחקר קצר - הגיינה בתרבויות שונות",
+      "כתיבה יצירתית - דיאלוג"
+    ],
+    "tags": [
+      "הגיינה",
+      "תקשורת",
+      "תקשורת_בין_אישית",
+      "מיומנויות_חברתיות",
+      "אחריות_אישית",
+      "משוב_בונה",
+      "אמפתיה",
+      "כבוד",
+      "תקשורת_לא_מילולית"
+    ],
+    "related_topics": [
+      "תקשורת לא-אלימה",
+      "אינטליגנציה רגשית",
+      "מיומנויות חברתיות",
+      "הערכה עצמית",
+      "בריאות אישית"
+    ],
+    "difficulty": "intermediate",
+    "preparation_time_minutes": 30,
+    "author": {
+      "name": "IRIS Education Platform",
+      "date_created": "2026-01-08",
+      "version": "1.0"
+    },
+    "adaptations": {
+      "younger_students": "פשט דוגמאות, התמקד בבסיס",
+      "advanced_students": "הוסף דיונים על אתיקה, תרבויות, פסיכולוגיה חברתית",
+      "special_needs": "הכן חומרי עזר ויזואליים, תסריטים מובנים"
+    },
+    "cultural_sensitivity": {
+      "warnings": [
+        "היה מודע לרגישויות תרבותיות ודתיות",
+        "לעולם לא תציין תלמידים ספציפיים כדוגמאות",
+        "שמור על סודיות"
+      ]
+    },
+    "resources": {
+      "lesson_plan": "lesson.md",
+      "assessment": "assessments/quiz.json",
+      "worksheets": "resources/documents/",
+      "presentations": "resources/",
+      "additional_reading": []
+    }
+  }
+}
